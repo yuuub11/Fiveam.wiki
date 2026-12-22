@@ -1,25 +1,17 @@
-## Add a habit
+A habit can be daily, on certain days, or "so many times" a week or month. If you don't feel like starting from scratch, the habits menu has Import Habits with ready templates.
 
-Give it a name and say how often:
+## How the streak works
 
-- **Every day**, or only on certain days.
-- **Weekly**, for example 3 times, on whatever days you like.
-- **Monthly**, a few times in the same way.
+Plus one for every mark. Today doesn't hurt the streak until the day is over. Days when the habit isn't planned are skipped.
 
-A reminder, category, color and icon are optional. Nothing comes to mind? Open Import Habits → Preset Templates and pick something.
+The "N times a week" habits confuse people most. Say you set the gym to three times a week. Once you've been three times, you can skip the rest of the week and keep the streak. But if you skip a day before you have three, the streak goes back to zero. Months work the same way.
 
-## Why is my streak what it is?
+A mark at 2 AM counts for the day before, because that day lasts until 5.
 
-Every mark adds 1 to the streak. Today won't break it until the day is over, and days the habit isn't planned for don't count at all.
+## If you forgot to mark it
 
-"N times a week" habits are a bit trickier. Say yours is 3 times a week. Do three, skip the rest, and the streak is alive. Skip a day before you get to three, and it breaks. Monthly ones work the same way.
+You can tap any past day in the weekly grid. Future days don't work.
 
-And remember 5 AM: a mark at 2 in the morning goes to the day before.
+## Archive
 
-## Forgot to mark it
-
-It happens. Open the weekly grid and tap the day. You can't mark days ahead of time.
-
-## Don't need a habit any more
-
-Tap Move to archive. It leaves the list but keeps its history. If you want it back, it's in Settings, under Archived Habits.
+If you're tired of a habit, archive it instead of deleting it. The history stays, and you can bring it back later from Archived Habits in the settings.

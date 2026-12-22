@@ -1,4 +1,4 @@
-Fiveam is written in Flutter. The code is open under the MIT license.
+Fiveam is written in Flutter and has an MIT license, so feel free to take the code and change it.
 
 ## Run it
 
@@ -38,4 +38,4 @@ flutter analyze
 flutter test
 ```
 
-Discuss a large change in [Ideas](https://github.com/yuuub11/Fiveam/discussions/categories/ideas) first. How versions ship is described in [release-process.md](https://github.com/yuuub11/Fiveam/blob/main/docs/release-process.md).
+If the change is large, write in [Ideas](https://github.com/yuuub11/Fiveam/discussions/categories/ideas) first. How versions ship is described in [release-process.md](https://github.com/yuuub11/Fiveam/blob/main/docs/release-process.md).

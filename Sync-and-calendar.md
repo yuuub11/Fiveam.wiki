@@ -1,23 +1,19 @@
-## Phone and computer
+Sign in with the same Google account on your phone and computer (Settings → Sync). There's nothing else to do.
 
-Sign in on both with the same Google account: Settings → Sync. After that your plan, tasks, habits and settings keep up by themselves.
-
-No internet? Carry on as usual. Changes wait on the device and go to the cloud as soon as you're back online.
-
-On Android and Windows you don't have to sign in at all, and then your data stays on the device.
+It works without the internet too, and changes are sent once you're back online. If you don't sign in at all, your data is only on this device. The web version requires signing in.
 
 ## Google Calendar
 
-It connects separately, in the same section. Choose which calendars to show in the plan. If you want it the other way round, with your plan in Google, turn on Add plan to calendar.
+It's in the same section but connects separately. You can choose which calendars to show, since not everyone needs holidays and other people's birthdays. To see your Fiveam items in Google, turn on Add plan to calendar.
 
-On Android you can use the phone calendar too, and that one needs no sign-in.
+On Android you can also use the phone's calendar, with no sign-in.
 
 ## Backup
 
-Settings → Backup → Save. You get a file you can keep wherever you like.
+Tap Save in the Backup section and you get a file with all your data. On phones and computers the app also makes its own copy once a week and keeps the last four.
 
-On phones and computers the app also makes a copy once a week and keeps the last four. Careful with restoring, though: it replaces everything on the device.
+Keep in mind that restoring a copy overwrites what's on the device now.
 
-## Delete everything
+## Deleting your account
 
-You can delete the account and its cloud data in the Sync section. The [guide](https://github.com/yuuub11/Fiveam/blob/main/docs/delete-account.md) has the details, and the [privacy policy](https://github.com/yuuub11/Fiveam/blob/main/docs/privacy.md) says what is stored.
+Also under Sync. What gets deleted is described [here](https://github.com/yuuub11/Fiveam/blob/main/docs/delete-account.md), and what is stored in the first place is in the [privacy policy](https://github.com/yuuub11/Fiveam/blob/main/docs/privacy.md).

@@ -1,16 +1,13 @@
-Set your group, and Fiveam pulls your classes from `api.campus.kpi.ua`. It works for Igor Sikorsky Kyiv Polytechnic Institute only.
+Go to Settings → KPI group & schedule and enter your group. The classes come from the site of KPI (Igor Sikorsky Kyiv Polytechnic Institute), so you need the internet for that. Afterwards the schedule opens offline too.
 
-1. Open Settings → KPI group & schedule.
-2. Type your group.
+When the university moves something around, tap Refresh schedule.
 
-You need the internet the first time. After that the schedule is there offline too. If a class was moved and yours still shows the old time, tap Refresh schedule.
+## Class links
 
-## Zoom and Meet links
+You can save a Zoom or Meet link right on the class card, and it'll be there every time. If the lecture has one link and the practical has another, set the class type. You can also tie a link to a day, or to the first or second week.
 
-So you don't have to dig through the chat a minute before class, save the link here: on the class card, or in Settings under Zoom links.
+All saved links are in the settings under Zoom links.
 
-If lectures and practicals have different links, set the class type. You can also narrow it down to a day and a week, first or second.
+## Other universities
 
-## I'm not from KPI
-
-For now only KPI gets an automatic schedule. Just leave the group empty, the rest of the app works as usual.
+Only KPI loads automatically. If you're from somewhere else, leave the group empty, it doesn't affect the rest.

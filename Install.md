@@ -1,30 +1,30 @@
-All the files are in the [latest release](https://github.com/yuuub11/Fiveam/releases/latest), under Assets. If it's empty for now, open the [web version](https://appfiveam.pages.dev).
+The files are in the [latest release](https://github.com/yuuub11/Fiveam/releases/latest) under Assets. If there's no release there yet, use the [web version](https://appfiveam.pages.dev) for now.
 
 ## Android
 
-Fiveam isn't on Google Play yet, so your phone will grumble a bit. That's normal.
+The app isn't on Google Play yet, so you have to install it from a file.
 
 1. Download `Fiveam-v…-android.apk` to your phone.
-2. Open it from the notification or in My Files → Downloads.
-3. Allow installs from this source.
+2. Open it from the notification, or find it in My Files → Downloads.
+3. The phone will ask to allow installs from this source. Allow it.
 4. Tap Install.
 
-Google Play Protect may show a warning. If it does, tap More details → Install anyway.
+If Google Play Protect steps in, tap More details and then Install anyway.
 
-Got a newer Samsung (One UI 6 or later) and it won't install? It's most likely Auto Blocker: Settings → Security and privacy. Turn it off, install Fiveam, then turn it back on.
+On Samsung phones with One UI 6 or newer, Auto Blocker often stops the install. It's in Settings under Security and privacy. Turn it off for a minute and put it back once the app is installed.
 
 ## Windows
 
-For a regular Intel or AMD computer, take `…-windows-x64-setup.exe`. An ARM laptop, for example one with a Snapdragon, needs `…-windows-arm64-setup.exe`.
+Most people need `…-windows-x64-setup.exe`. The file with `arm64` in its name is for ARM laptops, such as the Snapdragon ones.
 
-Run the file. If a blue SmartScreen window pops up, click More info → Run anyway. That's how Windows greets apps without a paid certificate.
+Windows will most likely show a blue SmartScreen window, because I don't have a paid certificate. Click More info and Run anyway.
 
-Don't want to install anything? Take `…-portable.zip`, unzip it and run `fiveam.exe`.
+There's also `…-portable.zip`, which you can just unzip and run `fiveam.exe` from.
 
 ## Browser
 
-Go to [appfiveam.pages.dev](https://appfiveam.pages.dev) and sign in with Google. The web version won't let you in without that.
+[appfiveam.pages.dev](https://appfiveam.pages.dev), with a Google sign-in. The web version doesn't work without it.
 
 ## Updating
 
-Just install the new version over the old one. No need to remove anything, your data stays.
+Install the new version right over the old one, your data isn't going anywhere.

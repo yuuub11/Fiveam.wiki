@@ -1,31 +1,29 @@
 ## Reminders don't come
 
-On Android it's usually the battery: the phone puts the app to sleep. Open Settings → Android permissions and turn on Notifications and Battery: unrestricted. Then tap Test notification in the notification settings.
+On Android the phone has most likely put the app to sleep. Under Android permissions, turn on Notifications and Battery: unrestricted, then tap Test notification in the notification settings. If it says something about quiet hours, you can turn them off right there.
 
-Does it mention quiet hours? You can change them in the same place.
+Windows and the browser don't have reminders yet.
 
-Windows and the browser have no reminders yet, so nothing is broken there.
+## My data isn't on the second device
 
-## The other device is empty
+Check that you didn't sign in there with a different Google account. If it's the same one, tap Sync now.
 
-Check that both use the same Google account. That's the most common reason. If they do, tap Sync now in the Sync section.
+## My habit got marked for yesterday
 
-## A mark went to yesterday
+That means it wasn't 5 AM yet. You can change the hour under Logical day.
 
-Until 5 AM it's still yesterday. If that doesn't suit you, change the hour under Logical day.
+## Deep Work doesn't block apps
 
-## Deep Work doesn't lock anything
-
-Locking only exists on Android and needs the Display over other apps permission. If the screen shows up but doesn't come back after an allowed app, turn on Usage access as well.
+Check the Display over other apps permission. If blocking works once and then doesn't come back, Usage access is missing. There's no blocking on Windows or in the browser.
 
 ## Voice doesn't work
 
-Voice needs three things: an AI key, the microphone permission and your consent to send the recording. The key is covered in [[Quick add]].
+It doesn't work without an AI key, see [[Quick add]]. If you have a key, check the microphone permission and whether you agreed to send the recording.
 
-## Everything disappeared in the browser
+## Everything's gone in the browser
 
-Browsers sometimes clear data of sites you haven't opened for a week. Sign in to your account and it all comes back from the cloud.
+A browser can clear a site's data by itself if you don't visit for a week. Sign in to your account and it comes back from the cloud.
 
-## Nothing helped
+## Something else
 
-Write in [Q&A](https://github.com/yuuub11/Fiveam/discussions/categories/q-a), or in [Issues](https://github.com/yuuub11/Fiveam/issues/new/choose) if it's definitely broken. Say what you run it on, which Fiveam version you have and what you did just before. A screenshot helps too.
+Write in [Q&A](https://github.com/yuuub11/Fiveam/discussions/categories/q-a) or [Issues](https://github.com/yuuub11/Fiveam/issues/new/choose). I need to know whether it's Android, Windows or the browser, which version, and what you tapped right before it broke.

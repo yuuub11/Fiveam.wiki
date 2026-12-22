@@ -1,16 +1,7 @@
-Hi! This is how to use Fiveam: where things are, and what to do when something doesn't work.
+A short guide to using Fiveam.
 
-If you're new, start with [[Install]] and then look at [[First steps]]. The rest can wait until you need it.
+[[Install]] and [[First steps]] are the best places to start. Everything else is in the side menu for when you need it. If something broke, look in [[Troubleshooting]] first, the usual suspects are there.
 
-- [[Plan and tasks]]
-- [[Habits]] (including how streaks are counted)
-- [[KPI schedule]]
-- [[Deep Work (EN)]]
-- [[Quick add]] by voice or text
-- [[Sync and calendar]]
-- [[Troubleshooting]]
-- [[For developers]]
+If your problem isn't there, write in [Q&A](https://github.com/yuuub11/Fiveam/discussions/categories/q-a) and we'll figure it out. I collect bugs in [Issues](https://github.com/yuuub11/Fiveam/issues/new/choose). If you found a vulnerability, please don't post it in the open, there's a [private form](https://github.com/yuuub11/Fiveam/security/advisories/new) for that.
 
-Can't find an answer? Ask in [Q&A](https://github.com/yuuub11/Fiveam/discussions/categories/q-a). Ideas go in [Ideas](https://github.com/yuuub11/Fiveam/discussions/categories/ideas), broken things in [Issues](https://github.com/yuuub11/Fiveam/issues/new/choose). If you found a security hole, please use the [private form](https://github.com/yuuub11/Fiveam/security/advisories/new) so that not everyone sees it.
-
-[Download](https://github.com/yuuub11/Fiveam/releases/latest) · [Open in browser](https://appfiveam.pages.dev) · [Українська](Home)
+[Download](https://github.com/yuuub11/Fiveam/releases/latest) · [Web version](https://appfiveam.pages.dev) · [Українська](Home)

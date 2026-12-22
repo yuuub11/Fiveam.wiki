@@ -1,16 +1,13 @@
-A timer for when you need to sit down and get it done.
+Set the time, tap Start session and work. The default is 50 minutes.
 
-Choose how many minutes (it starts at 50) and tap Start session. Every minute of a finished session gives you 10 XP, and every 250 XP is a new level.
+You get 10 XP for every minute, but only if you make it to the end. You level up every 250 XP.
 
-Need to leave early? Tap Emergency Exit, wait 15 seconds and confirm. The wait is on purpose: sometimes it's enough to change your mind. You get no XP for a session you cut short.
+You can leave early through Emergency Exit. It makes you wait 15 seconds, and there's no XP for that session.
 
-## Keeping the phone quiet
+## Blocking other apps
 
-On Android, Fiveam can cover other apps with its own screen while a session is running. For that, turn these on under Android permissions:
+Android only. If you open something else during a session, Fiveam puts its own screen on top.
 
-- Display over other apps, so the screen can show up at all;
-- Usage access, so it comes back when you leave an allowed app.
+It needs the Display over other apps permission for that. The second one, Usage access, lets the screen come back after you leave an allowed app. Both are in the settings under Android permissions.
 
-Mark whatever you need for work in Allowed apps.
-
-On Windows and in the browser you only get the timer.
+Add your music, dictionary or whatever you need for work to Allowed apps.

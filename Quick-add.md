@@ -1,23 +1,15 @@
-Type or say it the way you'd say it to a person, and Fiveam works out what it is:
+You type "gym at 3 pm" and the gym shows up in your schedule. "Buy milk" becomes a task for today, and "2 L of water every day" a habit.
 
-- "gym at 3 pm" goes to the schedule;
-- "buy milk" becomes a task for today;
-- "2 L of water every day" becomes a habit.
+One phrase can hold several things. If you start with "tomorrow", all of them go to tomorrow. And if the time you gave has already passed today, the item moves to tomorrow as well.
 
-You can do several at once: "tomorrow gym at 3 pm, buy milk". "Tomorrow" applies to both. And if you say "gym at 3 pm" at six in the evening, it goes to tomorrow, because that time has already passed today.
+You see everything before it's saved and can fix it. The AI gets things wrong sometimes, so have a look.
 
-You'll see the result before you save it, and you can fix anything.
+## AI key
 
-## Why an AI key
+You can type without a key. You need one to dictate, and it also makes long phrases come out more accurately.
 
-It works without one, but only with text: your device parses the phrase itself. With a key you can dictate, and it copes better with complicated phrases.
+You can create a key in [Groq](https://console.groq.com), [Google AI Studio](https://aistudio.google.com) or [OpenAI](https://platform.openai.com). Then paste it into Settings → AI Assistant and tap Save key.
 
-1. Create a key in [Groq](https://console.groq.com), [Google AI Studio](https://aistudio.google.com) or [OpenAI](https://platform.openai.com).
-2. Open Settings → AI Assistant.
-3. Paste the key and tap Save key.
+Your text or voice goes straight to the service the key belongs to. I don't see it. The app asks if you agree before the first time.
 
-## Where my words go
-
-Straight to the service whose key you pasted. They don't pass through Fiveam, and the app asks for your permission the first time. The key stays on your device.
-
-Don't post your key in Issues or Discussions, not even in a screenshot. If you leaked it by accident, delete it on the service's site and make a new one.
+The key itself is stored on your device. Don't send it to anyone. If it leaked somewhere, delete it on the service's site and make a new one.
